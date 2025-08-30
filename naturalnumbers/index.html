@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Numbers</title>
+</head>
+<body>
+  <h1>First 10 Natural Numbers</h1>
+  <ul id="numbers-list"></ul>
+
+  <script>
+    // Generate an array of the first 10 natural numbers
+    const naturalNumbers = Array.from({ length: 10 }, (_, index) => index + 1);
+
+    // Get the 'numbers-list' element
+    const listElement = document.getElementById("numbers-list");
+
+    // Loop through the array and create list items
+    naturalNumbers.forEach(number => {
+      const listItem = document.createElement("li");
+      listItem.textContent = number;
+      listElement.appendChild(listItem);
+    });
+  </script>
+</body>
+</html>
